@@ -109,3 +109,7 @@ pwsh -NoProfile -File tools\dev_check.ps1
 本專案基於 [MIT](LICENSE) 授權開源。
 原作者：駱君昊（Hao0321）與 [`Hao0321/claude-skill-social-post`](https://github.com/Hao0321/claude-skill-social-post) 貢獻者。
 維護維度與差異說明詳見 [FORK.md](FORK.md) 與 [NOTICE.md](NOTICE.md)。
+
+---
+
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/SanHsien)
