@@ -1,8 +1,8 @@
 {
   "deferrals": {
     "ruff": {
-      "deferredLatest": "0.17.3",
-      "reason": "2026-11-05 reviewed: 0.17.3 release notes and Python >=3.7 support checked; Windows dev gate passes with ruff 0.17.3. No pin or floor bump is needed because >=0.16 already permits this release; retain the compatibility floor and reassess when PyPI advances."
+      "deferredLatest": "0.17.8",
+      "reason": "Reviewed 2026-12-25: ruff 0.17.7 and 0.17.8 bring parser fixes and a changed default rule set; this repo selects E9,F explicitly, so the defaults do not apply. The full dev_check passes with ruff 0.17.8. The declared range already permits it, so the compatibility floor stays. Re-review when PyPI moves past 0.17.8."
     }
   }
 }
