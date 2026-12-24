@@ -88,7 +88,7 @@ def test_baseline_file_is_valid_and_complete() -> None:
     assert baseline["repo"] == "https://github.com/Hao0321/claude-skill-social-post.git"
     assert baseline["branch"] == "main"
     assert len(baseline["reviewed_through"]) == 40
-    assert baseline["reviewed_through"] == "c22737a33d6cf09c48690f8be076b28bffc43a67"
+    assert baseline["reviewed_through"] == "a4832ae06ed82e59d40e8859a086c21ec23512f9"
     assert re.fullmatch(r"\d{4}-\d{2}-\d{2}", baseline["reviewed_date"])
     assert isinstance(baseline["reviewed_pr_through"], int)
     assert isinstance(baseline["reviewed_issue_through"], int)

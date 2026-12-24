@@ -2,7 +2,7 @@
 
 記錄如何安全、可重複地追蹤 [`Hao0321/claude-skill-social-post`](https://github.com/Hao0321/claude-skill-social-post) 的更新。
 
-當前審查基準 Commit 為 `c22737a` (2026-10-25)。
+當前審查基準 Commit 為 `a4832ae` (2026-12-25)。
 
 ## Remote 設定
 
@@ -17,7 +17,7 @@ git remote -v
 
 | 上游對象 | 類別 | 狀態 | 審查評估結論 |
 |---|---|---|---|
-| `main` | 主分支 | 已審查至 `c22737a` | 部分延後（D-06、D-07、D-08），不等於全部已合併 |
+| `main` | 主分支 | 已審查至 `a4832ae` | 部分延後（D-06、D-07、D-08、D-12），不等於全部已合併 |
 | `fix/m10-metric-correction` | 分支 | 已合併落後 | 所有 commits 早已併入 `main`，無需引進 |
 | `#4` | Pull Request | 已合併 (2026-07-16) | 修正第一篇爆款數據為 FB 洞察真值 (M10)，已包含於主線 |
 | `#5` | Pull Request | 已合併 (2026-08-11) | v2.0.0: 結構化成效學習引擎，已包含於主線 |

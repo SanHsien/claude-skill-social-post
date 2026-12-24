@@ -1,9 +1,9 @@
 {
   "repo": "https://github.com/Hao0321/claude-skill-social-post.git",
   "branch": "main",
-  "reviewed_through": "c22737a33d6cf09c48690f8be076b28bffc43a67",
-  "reviewed_date": "2026-11-22",
-  "reviewed_pr_through": 9,
+  "reviewed_through": "a4832ae06ed82e59d40e8859a086c21ec23512f9",
+  "reviewed_date": "2026-12-25",
+  "reviewed_pr_through": 13,
   "reviewed_issue_through": 10,
   "monitored": [
     {
@@ -12,8 +12,8 @@
       "state": "open"
     },
     {
-      "item": "pr#9",
-      "head": "671cdc63a2d76765e81c47045a5e6b7bc7549d96",
+      "item": "pr#13",
+      "head": "f6c0917cd31c31447d9a91379fc95324ece40942",
       "state": "open"
     }
   ],

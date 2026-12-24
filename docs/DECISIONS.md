@@ -125,3 +125,15 @@
     - 理由：外部推廣與設計夥伴邀請，推銷未經審查的第三方套件（`silicon-teahouse`）與外部 API 端點（`1vr.com`），僅匹配 README 的 `git clone` 指令，非程式碼缺陷報告；不引入第三方網路端點或安裝其提及之套件。
     - 重看條件：無需重看（除非上游作者日後針對本體另開實質程式碼 Issue，依新編號評估）。
 - **後果**：`tools/upstream_baseline.json` 更新 `reviewed_date` 為 `2026-11-22`、`reviewed_through` 維持 `c22737a33d6cf09c48690f8be076b28bffc43a67`、`reviewed_pr_through` 推進至 `9`、`reviewed_issue_through` 推進至 `10`，並以 `monitored` 追蹤未合併 PR `#8` 與 `#9`。
+
+## D-12: 上游審查 v2.6.0／v2.6.1 與 PR #11–#13（c22737a..a4832ae，2026-12-25）
+
+- **範圍**：上游 `main` 新增 4 個 commit（兩個版本加兩個 merge）；PR #9 於 2026-11-23 未合併關閉；PR 檢查至 `#13`，Issue `#10` 以上沒有新項目。
+- **決定**：
+  - `7b13912`／PR #11（v2.6.0：成效分析只用發佈時間、匯入審查、保留未知指標）：**defer**。`social_intake_analysis.py` 匯入 `social_governance_store`、`social_primitives`，`review_outcome_intakes.py` 匯入 `social_cohorts`、`social_primitives`；這些模組屬 D-07 延後的 `e0720ed`，本 fork 沒有。唯一不依賴它們的 `social_outcome_time_policy.py` 會改掉現行契約：本 fork 的快照記錄 `captured_at` 並以它排序（`social_data.py`、`outcome-workflow.md`），上游改成讀取時忽略、寫入時丟棄，不能單獨移植。
+  - `de333c3`／PR #12（v2.6.1：向作者要資料前的檢查）：**defer**。`social_ask_gate.py` 匯入 `review_outcome_intakes` 與 `social_outcome_time_policy`，前置同上。
+  - `1481cf0`、`a4832ae`：merge commit，無獨立內容。
+  - PR #13（open，head `f6c0917cd31c31447d9a91379fc95324ece40942`，虛構房仲範例，只動 `references/`）：**defer，釘入 `monitored`**。未合併，且只是範例文件。
+  - PR #9：已關閉未合併，移出 `monitored`；PR #8 仍 open、head 未變，續留。
+- **觸發條件**：決定引進 `e0720ed` 的治理結構時，把 `e0720ed`、`9aa920b`、v2.6.0、v2.6.1 當成一批整合，先決定既有 `captured_at` 資料如何遷移，再跑 `tools\test_product.ps1`。
+- **後果**：baseline 推進到 `a4832ae06ed82e59d40e8859a086c21ec23512f9`、PR #13、Issue #10；代表已審查，不代表已合併。沒有產品檔變更。
